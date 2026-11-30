@@ -12,7 +12,7 @@
     "typecheck": "tsc -p types/tsconfig.service-worker.json && tsc -p types/tsconfig.contenu.json && tsc -p types/tsconfig.popup.json && tsc -p types/tsconfig.options.json && tsc -p types/tsconfig.diagnostic.json"
   },
   "devDependencies": {
-    "@types/chrome": "^0.3.7",
+    "@types/chrome": "^0.3.9",
     "playwright-core": "^1.65.1",
     "typescript": "^6.0.3"
   }
